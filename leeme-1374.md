@@ -20,4 +20,4 @@
 ## Normalizacion (gris)
 ![alt text](image-8.png)
 ## Terminal
-![alt text](image-9.png)
+![alt text](image-10.png)
